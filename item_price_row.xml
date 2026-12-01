@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="8dp"
+    android:paddingVertical="4dp">
+
+    <EditText
+        android:id="@+id/etItemDesc"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_weight="0.58"
+        android:background="@android:color/transparent"
+        android:hint="নাম লিখুন..."
+        android:inputType="text"
+        android:paddingHorizontal="6dp"
+        android:textColor="@color/text_primary"
+        android:textSize="14.5sp" />
+
+    <EditText
+        android:id="@+id/etItemAmount"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_weight="0.30"
+        android:background="@android:color/transparent"
+        android:gravity="end|center_vertical"
+        android:hint="0"
+        android:inputType="numberDecimal"
+        android:paddingHorizontal="6dp"
+        android:textColor="@color/text_primary"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <ImageButton
+        android:id="@+id/btnDeleteRow"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="মুছুন"
+        android:src="@android:drawable/ic_menu_close_clear_cancel" />
+</LinearLayout>
